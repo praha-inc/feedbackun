@@ -62,7 +62,7 @@
     "@vanilla-extract/next-plugin": "2.5.2",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "wrangler": "4.169.1"
   }
